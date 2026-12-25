@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: DevDeck Releases
+    url: https://github.com/OWNER/REPOSITORY/releases
+    about: Download released versions of DevDeck.
