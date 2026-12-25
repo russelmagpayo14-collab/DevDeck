@@ -1,12 +1,12 @@
-DevDeck
+#DevDeck
 
-A portable developer toolbox with 349 standalone tools and a Python-powered local backend.
+##A portable developer toolbox with 349 standalone tools and a Python-powered local backend.
 
-DevDeck brings developer utilities together in one portable application.
+##DevDeck brings developer utilities together in one portable application.
 
-Download
+#Download
 
-Get the latest complete DevDeck package from the "GitHub Releases" (../../releases) page.
+##Get the latest complete DevDeck package from the "GitHub Releases" (../../releases) page.
 
 1. Open the Releases page.
 2. Choose the version you want.
@@ -14,9 +14,9 @@ Get the latest complete DevDeck package from the "GitHub Releases" (../../releas
 4. Extract the ZIP.
 5. Follow the included README for installation and usage.
 
-Important: The complete application source, tools, dependencies list, and platform launchers are distributed in the release ZIP. This repository contains project information and community resources.
+##Important: The complete application source, tools, dependencies list, and platform launchers are distributed in the release ZIP. This repository contains project information and community resources.
 
-Features
+#Features
 
 - Browser-based developer dashboard.
 - 349 standalone developer tools.
@@ -24,31 +24,31 @@ Features
 - Python-powered local backend for supported features.
 - Setup and launch scripts for supported platforms.
 
-Platform Support
+#Platform Support
 
-The release package includes launchers and setup instructions for:
+##The release package includes launchers and setup instructions for:
 
 - Android Termux
 - Linux / Unix
 - macOS
 - Windows
 
-Check the README included in each release for requirements and installation instructions.
+##Check the README included in each release for requirements and installation instructions.
 
-Issues and Contributions
+#Issues and Contributions
 
 - "Report a bug" (../../issues/new?template=bug_report.yml)
 - "Request a feature" (../../issues/new?template=feature_request.yml)
 - "Browse existing issues" (../../issues)
 
-Please search existing issues before opening a new one.
+##Please search existing issues before opening a new one.
 
-Releases
+#Releases
 
-Each release provides a complete downloadable application package with versioned release notes.
+##Each release provides a complete downloadable application package with versioned release notes.
 
-Visit "GitHub Releases" (../../releases) for downloads and updates.
+##Visit "GitHub Releases" (../../releases) for downloads and updates.
 
-License
+#License
 
-See "LICENSE" (LICENSE) for licensing terms.
+##See "LICENSE" (LICENSE) for licensing terms.
