@@ -10,7 +10,7 @@
 
 1. Open the Releases page.
 2. Choose the version you want.
-3. Download the attached "DevDeck-v1.0.0.zip" package (or the latest version).
+3. Download the attached "DevDeck-v0.10.zip" package (or the latest version).
 4. Extract the ZIP.
 5. Follow the included README for installation and usage.
 
